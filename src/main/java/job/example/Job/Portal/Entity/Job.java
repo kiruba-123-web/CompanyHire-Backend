@@ -62,6 +62,7 @@ public class Job {
     private String title;
 
     @NotBlank(message = "Job description is required")
+    @Column(columnDefinition = "TEXT")
     private String description;
 
     @NotBlank(message = "Location is required")
